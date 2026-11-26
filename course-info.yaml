@@ -1,0 +1,15 @@
+type: hyperskill
+title: Battleship (Kotlin)
+language: English
+summary: <p>Writing games is probably one of the most exciting tasks in programming.
+  Develop your own version of the popular "Battleship Game" to play with your friends!</p>
+programming_language: Kotlin
+content:
+  - Battleship (Kotlin)
+additional_files:
+  - name: build.gradle
+    visible: true
+  - name: settings.gradle
+    visible: true
+mode: Study
+yaml_version: 5

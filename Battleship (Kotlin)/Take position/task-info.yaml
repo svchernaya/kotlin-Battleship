@@ -1,0 +1,15 @@
+type: edu
+custom_name: Take position!
+files:
+  - name: src/battleship/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/BattleshipTest.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/363/stages/2150/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 06 Sep 2026 18:12:38 UTC"
+record: -1

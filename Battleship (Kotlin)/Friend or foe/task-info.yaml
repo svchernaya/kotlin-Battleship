@@ -1,0 +1,10 @@
+type: edu
+files:
+  - name: src/battleship/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/BattleshipTest.kt
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/363/stages/2154/implement#comment
+status: Unchecked
+record: -1
